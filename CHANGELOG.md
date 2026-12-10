@@ -2,6 +2,31 @@
 
 All notable public changes to **The Matchless Kung Fu — English Overhaul** will be documented here.
 
+## v1.0.5 — 2026-12-10
+
+- **Names:** the relations panel and relation lists, sect-fight and tournament tips, trade windows, employee management, sect lineage and training now show names the same way as the rest of the game.
+- **Sect names:** sects stored in saves from before the current terminology, such as Mount Millibeast, Five-dragon Cult and Seance, now show their current English names.
+- **World map:** the large map's region labels are now in English, upright and easy to read. 影针林 is now Shadow Needle Forest everywhere.
+- **Time display:** the English date and time sit in their own block beside the character bar, the clock shows two digits (09:05), and the twelve hour couplets have English adaptations.
+- **Notices:** affinity, reputation and sin notices read as full sentences, for example "You executed X. Affinity dropped: A, B." and "Your sin value rose by 5."
+- **Fixes:**
+  - The thief in the lockpicking encounter is named: Man in Black, and Bai Zhantang once revealed.
+  - A doubled "Hmm?" on the road is gone.
+  - Sect task titles no longer start with a stray "<".
+  - The "Your Path to Power" title and a line in events 415 and 421 read correctly.
+- **Developer cheat screen (F9):** English labels, readable NPC lists and a search box.
+- **Mod panel:** the author now shows as kijuyi.
+
+**Known limits:**
+
+- Biography entries written before this update keep their stored wording.
+- The cheat screen's Force Event list still shows the game's internal Chinese event descriptions.
+- Advancement headings can still show a missing space (issue #2).
+- A few rarely seen screens were reviewed in the text but not yet checked in game.
+- No save migration is performed.
+
+**Release asset:** [Matchless_English_Overhaul_v1.0.5.zip](https://github.com/kijuyi/Matchless-English-Overhaul/releases/download/v1.0.5/Matchless_English_Overhaul_v1.0.5.zip). [SHA256 and installation layout](docs/V1.0.5-RELEASE-NOTES.md).
+
 ## v1.0.4 — 2026-11-10
 
 - **Interface review:** an editorial pass over the rest of the game's text outside events: items, Inner Kungfu and skill effects, buildings, the map and sects, buttons, notices, letters and encounters.

@@ -2,7 +2,7 @@
 
 A comprehensive fan-made English localization overhaul for **The Matchless Kung Fu**.
 
-> **Current release:** v1.0.4<br>
+> **Current release:** v1.0.5<br>
 > **Tested game version:** 1.4.0.7  
 > **Standalone:** BET is **not** required.
 
@@ -46,6 +46,31 @@ AI output was **not treated as authoritative or accepted as raw machine translat
 Multiple AI systems were used at different stages of the project, alongside manual playtesting, screenshots, static analysis, and editorial adjudication.
 
 The goal was to use AI as a research and review tool to reduce the problems normally associated with machine-translated localization, not to ship another unreviewed MTL pass.
+
+## What's new in v1.0.5
+
+- **Names:** the relations panel and relation lists, sect-fight and tournament tips, trade windows, employee management, sect lineage and training now show names the same way as the rest of the game.
+- **Sect names:** sects stored in saves from before the current terminology, such as Mount Millibeast, Five-dragon Cult and Seance, now show their current English names.
+- **World map:** the large map's region labels are now in English, upright and easy to read. 影针林 is now Shadow Needle Forest everywhere.
+- **Time display:** the English date and time sit in their own block beside the character bar, the clock shows two digits (09:05), and the twelve hour couplets have English adaptations.
+- **Notices:** affinity, reputation and sin notices read as full sentences, for example "You executed X. Affinity dropped: A, B." and "Your sin value rose by 5."
+- **Fixes:**
+  - The thief in the lockpicking encounter is named: Man in Black, and Bai Zhantang once revealed.
+  - A doubled "Hmm?" on the road is gone.
+  - Sect task titles no longer start with a stray "<".
+  - The "Your Path to Power" title and a line in events 415 and 421 read correctly.
+- **Developer cheat screen (F9):** English labels, readable NPC lists and a search box.
+- **Mod panel:** the author now shows as kijuyi.
+
+**Known limits:**
+
+- Biography entries written before this update keep their stored wording.
+- The cheat screen's Force Event list still shows the game's internal Chinese event descriptions.
+- Advancement headings can still show a missing space (issue #2).
+- A few rarely seen screens were reviewed in the text but not yet checked in game.
+- No save migration is performed.
+
+[Release notes](docs/V1.0.5-RELEASE-NOTES.md) · [Changelog](CHANGELOG.md).
 
 ## What's new in v1.0.4
 
@@ -119,14 +144,16 @@ Notable changes include:
 
 <a id="installation--v103-steam-windows-or-linuxproton"></a>
 
-## Installation — v1.0.4 (Steam, Windows or Linux/Proton)
+<a id="installation--v104-steam-windows-or-linuxproton"></a>
 
-Download [Matchless_English_Overhaul_v1.0.4.zip](https://github.com/kijuyi/Matchless-English-Overhaul/releases/download/v1.0.4/Matchless_English_Overhaul_v1.0.4.zip) and verify its [SHA256](#v104-verification).
+## Installation — v1.0.5 (Steam, Windows or Linux/Proton)
 
-**v1.0.4, like v1.0.2 and v1.0.3, is a full runtime mod package. Do not use the old v1.0.1 PAK-only instructions.** This ZIP contains no `install_linux.sh` or `uninstall_linux.sh`. Its layout is:
+Download [Matchless_English_Overhaul_v1.0.5.zip](https://github.com/kijuyi/Matchless-English-Overhaul/releases/download/v1.0.5/Matchless_English_Overhaul_v1.0.5.zip) and verify its [SHA256](#v105-verification).
+
+**v1.0.5, like v1.0.2 to v1.0.4, is a full runtime mod package. Do not use the old v1.0.1 PAK-only instructions.** This ZIP contains no `install_linux.sh` or `uninstall_linux.sh`. Its layout is:
 
 ```text
-Matchless_EnglishOverhaul_v1.0.4/
+Matchless_EnglishOverhaul_v1.0.5/
   INSTALL.txt
   COMPONENTS.json
   CHANGELOG.md
@@ -147,7 +174,7 @@ The manual update below uses that existing subscribed item as the game's loader 
 ### Windows — manual update of the subscribed carrier
 
 1. Subscribe to the existing Workshop item above, let Steam finish downloading it, then close the game completely.
-2. Extract the ZIP. Open `Matchless_EnglishOverhaul_v1.0.4/mod/`.
+2. Extract the ZIP. Open `Matchless_EnglishOverhaul_v1.0.5/mod/`.
 3. Locate the **existing** Workshop cache folder for that item, in its Steam library:
 
    `<SteamLibrary>\steamapps\workshop\content\1696440\3808208955\`
@@ -164,7 +191,7 @@ Use the existing item folder under the library that actually stores its Workshop
 
 This applies to native and Flatpak Steam libraries; their library roots differ. Close the game **and Proton** first. Back up that item folder outside Steam, then copy the same three files from the extracted `mod/` directory into it. Preserve the exact case of `Src/Main.js`, `Content/Pak` and `WorkItem.json`. Do not copy into the Proton prefix or into `HMS_00/Content/Paks/`.
 
-Linux example, **after making the backup**, from inside the extracted `Matchless_EnglishOverhaul_v1.0.4` directory (replace the library path):
+Linux example, **after making the backup**, from inside the extracted `Matchless_EnglishOverhaul_v1.0.5` directory (replace the library path):
 
 ```bash
 MODROOT="/path/to/SteamLibrary/steamapps/workshop/content/1696440/3808208955"
@@ -184,7 +211,7 @@ If you previously installed this overhaul directly into `HMS_00/Content/Paks/`, 
 
 Close the game and Proton, restore the three exact files from your pre-update carrier backup, then restart. Verify their hashes if recorded. Do not restore or modify saves to roll back mod files; mod rollback does not undo world progress.
 
-To remove the overhaul entirely, unsubscribe from its Workshop item and remove only any identified legacy standalone overhaul PAK you installed separately. Leave original game files and other mods untouched. There is no uninstall script in the v1.0.4 ZIP.
+To remove the overhaul entirely, unsubscribe from its Workshop item and remove only any identified legacy standalone overhaul PAK you installed separately. Leave original game files and other mods untouched. There is no uninstall script in the v1.0.5 ZIP.
 
 ## Compatibility
 
@@ -225,7 +252,23 @@ Especially useful reports include:
 
 See [REPORTING-BUGS.md](REPORTING-BUGS.md) for details.
 
-## v1.0.4 verification
+## v1.0.5 verification
+
+ZIP SHA256:
+
+```text
+9e01b0acfa3f4586a9375daa76f727dce97ca252d13e18cba05a2199f18aca42
+```
+
+Windows PowerShell: `Get-FileHash .\Matchless_English_Overhaul_v1.0.5.zip -Algorithm SHA256`
+
+Linux: `sha256sum Matchless_English_Overhaul_v1.0.5.zip`
+
+The three individual payload hashes are in `COMPONENTS.json` and the [release notes](docs/V1.0.5-RELEASE-NOTES.md#package-identity).
+
+<a id="v104-verification"></a>
+
+## v1.0.4 verification (historical)
 
 ZIP SHA256:
 
